@@ -1,0 +1,157 @@
+{
+  "title": "Poliwhirl Desk Fan",
+  "summary": "A 3D-printable desk fan inspired by Poliwhirl. Uses a standard 80mm USB fan. All parts print separately and assemble without glue. Serviceable, modular and easy to customize.",
+  "overall_size_mm": { "x": 125.0, "y": 90.0, "z": 145.0 },
+  "parts": [
+    {
+      "id": 1,
+      "name": "Rear Shell",
+      "quantity": 1,
+      "shape": "shell",
+      "size_mm": { "x": 125.0, "y": 62.0, "z": 112.0 },
+      "color": "Blue",
+      "material": "PLA",
+      "wall_thickness_mm": 2.75,
+      "print_orientation": "Open side up",
+      "assembly_index": 0,
+      "notes": "Houses the fan bracket, USB cable channel and 4x M3 heat-set inserts."
+    },
+    {
+      "id": 2,
+      "name": "Front Ring Bezel",
+      "quantity": 1,
+      "shape": "ring",
+      "size_mm": { "x": 96.0, "y": 96.0, "z": 10.0 },
+      "color": "White",
+      "material": "PLA",
+      "wall_thickness_mm": 5.0,
+      "print_orientation": "Flat",
+      "assembly_index": 2,
+      "notes": "Snaps into the rear shell; the spiral grill press-fits into it."
+    },
+    {
+      "id": 3,
+      "name": "Spiral Grill",
+      "quantity": 1,
+      "shape": "spiral_grill",
+      "size_mm": { "x": 84.0, "y": 84.0, "z": 4.0 },
+      "color": "Black",
+      "material": "PLA",
+      "print_orientation": "Flat",
+      "assembly_index": 3
+    },
+    {
+      "id": 4,
+      "name": "Left Eye",
+      "quantity": 1,
+      "shape": "eye",
+      "size_mm": { "x": 24.0, "y": 24.0, "z": 24.0 },
+      "color": "White / Black",
+      "material": "PLA",
+      "print_orientation": "Flat",
+      "assembly_index": 4
+    },
+    {
+      "id": 5,
+      "name": "Right Eye",
+      "quantity": 1,
+      "shape": "eye",
+      "size_mm": { "x": 24.0, "y": 24.0, "z": 24.0 },
+      "color": "White / Black",
+      "material": "PLA",
+      "print_orientation": "Flat",
+      "assembly_index": 5
+    },
+    {
+      "id": 6,
+      "name": "Left Hand",
+      "quantity": 1,
+      "shape": "blob",
+      "size_mm": { "x": 30.0, "y": 24.0, "z": 26.0 },
+      "color": "White",
+      "material": "PLA",
+      "print_orientation": "Palm down",
+      "assembly_index": 6
+    },
+    {
+      "id": 7,
+      "name": "Right Hand",
+      "quantity": 1,
+      "shape": "blob",
+      "size_mm": { "x": 30.0, "y": 24.0, "z": 26.0 },
+      "color": "White",
+      "material": "PLA",
+      "print_orientation": "Palm down",
+      "assembly_index": 7
+    },
+    {
+      "id": 8,
+      "name": "Left Foot",
+      "quantity": 1,
+      "shape": "blob",
+      "size_mm": { "x": 42.0, "y": 34.0, "z": 26.0 },
+      "color": "Blue",
+      "material": "PLA",
+      "print_orientation": "Sole down",
+      "assembly_index": 8
+    },
+    {
+      "id": 9,
+      "name": "Right Foot",
+      "quantity": 1,
+      "shape": "blob",
+      "size_mm": { "x": 42.0, "y": 34.0, "z": 26.0 },
+      "color": "Blue",
+      "material": "PLA",
+      "print_orientation": "Sole down",
+      "assembly_index": 9
+    },
+    {
+      "id": 10,
+      "name": "Fan Bracket",
+      "quantity": 1,
+      "shape": "frame",
+      "size_mm": { "x": 86.0, "y": 86.0, "z": 6.0 },
+      "color": "Black",
+      "material": "PLA",
+      "print_orientation": "Flat",
+      "assembly_index": 1,
+      "notes": "Screw-mounted to the rear shell with 4x M3 x 8mm into heat-set inserts."
+    },
+    {
+      "id": 11,
+      "name": "Rear Door",
+      "quantity": 1,
+      "shape": "panel",
+      "size_mm": { "x": 46.0, "y": 62.0, "z": 3.0 },
+      "color": "Blue",
+      "material": "PLA",
+      "print_orientation": "Flat",
+      "assembly_index": 10,
+      "notes": "Vented; held on with 4x 6x2mm magnets."
+    }
+  ],
+  "hardware": [
+    { "name": "80mm USB Fan", "quantity": 1, "spec": "80 x 80 x 25 mm, 5V USB" },
+    { "name": "M3 x 8mm socket head screw", "quantity": 4, "spec": "M3 x 8mm" },
+    { "name": "M3 heat-set insert", "quantity": 4, "spec": "M3" },
+    { "name": "Magnet", "quantity": 4, "spec": "6 x 2 mm" },
+    { "name": "USB cable", "quantity": 1, "spec": "Type-C recommended" }
+  ],
+  "assembly_steps": [
+    "Screw fan bracket to rear shell using M3 screws and inserts.",
+    "Connect USB fan cable.",
+    "Snap front ring into rear shell.",
+    "Place spiral grill into front ring (press fit or twist lock).",
+    "Insert eyes, hands and feet into their sockets.",
+    "Attach rear door with magnets.",
+    "Plug in USB and enjoy!"
+  ],
+  "print_settings": {
+    "layer_height_mm": "0.16-0.20mm",
+    "infill": "15-20% Gyroid",
+    "walls": "3-4 perimeters",
+    "top_bottom_layers": "4 layers"
+  },
+  "source_image": "examples/poliwhirl_desk_fan.png"
+}
