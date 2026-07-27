@@ -1,0 +1,11 @@
+# Core: the spec contract and the vision step.
+anthropic>=0.75
+pydantic>=2.0
+
+# Optional but recommended: lets the tool downscale oversized sheets before
+# sending them, and cut each part's thumbnail out for use as a scene reference.
+pillow>=10.0
+
+# Optional: Blender as a Python module, if you don't have a `blender`
+# executable. Version-locked to your Python (bpy 4.2 needs Python 3.11).
+# bpy==4.2.0

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec2blend"
+version = "0.1.0"
+description = "Turn a 3D-printing spec sheet image into a Blender project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.75",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+# Thumbnail crops and downscaling of oversized sheets.
+images = ["pillow>=10.0"]
+# Blender as a Python module, for machines with no `blender` executable.
+blender = ["bpy>=4.2"]
+
+[project.scripts]
+spec2blend = "spec2blend.cli:main"
+
+[tool.setuptools]
+packages = ["spec2blend"]

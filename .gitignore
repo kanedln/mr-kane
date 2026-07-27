@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Blender output and its backups
+*.blend1
+*.blend2
+
+# Generated locally by the pipeline; regenerate rather than commit
+/out/
+/stl/
+*_refs/

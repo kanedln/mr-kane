@@ -1,0 +1,28 @@
+{
+  "title": "Shape Coverage Fixture",
+  "summary": "One part per ShapeKind, used by tests/test_build.py to check that every builder produces geometry at exactly the stated millimetre size.",
+  "overall_size_mm": { "x": 400.0, "y": 100.0, "z": 100.0 },
+  "parts": [
+    { "id": 1,  "name": "shell",        "shape": "shell",        "size_mm": {"x": 60, "y": 40, "z": 50}, "color": "Blue",  "material": "PLA", "wall_thickness_mm": 2.5 },
+    { "id": 2,  "name": "ring",         "shape": "ring",         "size_mm": {"x": 50, "y": 50, "z": 8},  "color": "White", "material": "PLA" },
+    { "id": 3,  "name": "spiral grill", "shape": "spiral_grill", "size_mm": {"x": 48, "y": 48, "z": 4},  "color": "Black", "material": "PLA" },
+    { "id": 4,  "name": "radial grill", "shape": "radial_grill", "size_mm": {"x": 48, "y": 48, "z": 4},  "color": "Black", "material": "PLA" },
+    { "id": 5,  "name": "disc",         "shape": "disc",         "size_mm": {"x": 30, "y": 30, "z": 5},  "color": "Grey",  "material": "PLA" },
+    { "id": 6,  "name": "sphere",       "shape": "sphere",       "size_mm": {"x": 25, "y": 25, "z": 25}, "color": "Red",   "material": "PLA" },
+    { "id": 7,  "name": "eye",          "shape": "eye",          "size_mm": {"x": 22, "y": 22, "z": 22}, "color": "White / Black", "material": "PLA" },
+    { "id": 8,  "name": "blob",         "shape": "blob",         "size_mm": {"x": 34, "y": 26, "z": 28}, "color": "White", "material": "PLA" },
+    { "id": 9,  "name": "frame",        "shape": "frame",        "size_mm": {"x": 60, "y": 60, "z": 6},  "color": "Black", "material": "PLA" },
+    { "id": 10, "name": "panel",        "shape": "panel",        "size_mm": {"x": 40, "y": 55, "z": 3},  "color": "Blue",  "material": "PLA" },
+    { "id": 11, "name": "plate",        "shape": "plate",        "size_mm": {"x": 40, "y": 30, "z": 4},  "color": "Green", "material": "PLA" },
+    { "id": 12, "name": "box",          "shape": "box",          "size_mm": {"x": 20, "y": 20, "z": 20}, "color": "Orange","material": "PLA" },
+    { "id": 13, "name": "cylinder",     "shape": "cylinder",     "size_mm": {"x": 18, "y": 18, "z": 30}, "color": "Yellow","material": "PLA" },
+    { "id": 14, "name": "tube",         "shape": "tube",         "size_mm": {"x": 24, "y": 24, "z": 30}, "color": "Purple","material": "PLA", "wall_thickness_mm": 2.0 },
+    { "id": 15, "name": "fan",          "shape": "fan",          "size_mm": {"x": 80, "y": 80, "z": 25}, "color": "Black", "material": "ABS" },
+    { "id": 16, "name": "screw",        "shape": "screw",        "size_mm": {"x": 3, "y": 3, "z": 8},    "color": "Silver","material": "steel" },
+    { "id": 17, "name": "insert",       "shape": "insert",       "size_mm": {"x": 5, "y": 5, "z": 5},    "color": "Bronze","material": "brass" },
+    { "id": 18, "name": "unknown kind", "shape": "box",          "size_mm": {"x": 15, "y": 15, "z": 15}, "color": "Not A Colour", "material": "PLA" }
+  ],
+  "hardware": [{ "name": "Test hardware", "quantity": 2, "spec": "n/a" }],
+  "assembly_steps": ["Nothing to assemble; this is a fixture."],
+  "print_settings": { "layer_height_mm": "0.2mm", "infill": "20%" }
+}
